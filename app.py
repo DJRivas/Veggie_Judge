@@ -48,7 +48,7 @@ IMPORTANT:
 
 def analyze_image_with_gemini(image_file):
     # UPDATED TO PRO MODEL
-    model = genai.GenerativeModel('gemini-1.5-pro')
+    genai.GenerativeModel('gemini-1.5-pro-latest')
     
     image_parts = [
         {
